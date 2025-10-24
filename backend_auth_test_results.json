@@ -1,0 +1,239 @@
+{
+  "summary": {
+    "total_tests": 35,
+    "passed_tests": 33,
+    "failed_tests": 2,
+    "success_rate": 94.28571428571428,
+    "timestamp": "2025-09-23T17:54:47.205243",
+    "test_type": "authenticated_backend_api"
+  },
+  "detailed_results": [
+    {
+      "test_name": "API Health Check",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:44.789627"
+    },
+    {
+      "test_name": "Register User: testuser_175444@example.com",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:45.087761"
+    },
+    {
+      "test_name": "Login User: testuser_175444@example.com",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:45.376989"
+    },
+    {
+      "test_name": "Get Current User",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:45.430707"
+    },
+    {
+      "test_name": "Access Tasks Without Auth",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Response: {'detail': 'Not authenticated'}",
+      "timestamp": "2025-09-23T17:54:45.482468"
+    },
+    {
+      "test_name": "Create Task Without Auth",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Response: {'detail': 'Not authenticated'}",
+      "timestamp": "2025-09-23T17:54:45.532260"
+    },
+    {
+      "test_name": "Login with Wrong Password",
+      "success": true,
+      "details": "Status: 401, Expected: 401",
+      "timestamp": "2025-09-23T17:54:45.822363"
+    },
+    {
+      "test_name": "Login with Non-existent Email",
+      "success": true,
+      "details": "Status: 401, Expected: 401",
+      "timestamp": "2025-09-23T17:54:45.879257"
+    },
+    {
+      "test_name": "Duplicate Registration: testuser_175444@example.com",
+      "success": true,
+      "details": "Status: 400, Expected: 400",
+      "timestamp": "2025-09-23T17:54:45.931199"
+    },
+    {
+      "test_name": "Create Task: One-time Task",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:45.988178"
+    },
+    {
+      "test_name": "Task User Association",
+      "success": true,
+      "details": "Task correctly associated with user 04fd6edf-e12f-47b2-bb2d-cb97e3352453",
+      "timestamp": "2025-09-23T17:54:45.988241"
+    },
+    {
+      "test_name": "Create Task: Regular Task",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.045603"
+    },
+    {
+      "test_name": "Task User Association",
+      "success": true,
+      "details": "Task correctly associated with user 04fd6edf-e12f-47b2-bb2d-cb97e3352453",
+      "timestamp": "2025-09-23T17:54:46.045652"
+    },
+    {
+      "test_name": "Get Daily Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.099233"
+    },
+    {
+      "test_name": "Get Weekly Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.155994"
+    },
+    {
+      "test_name": "Get Monthly Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.214558"
+    },
+    {
+      "test_name": "Create Task: CRUD Test Task",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.267014"
+    },
+    {
+      "test_name": "Task User Association",
+      "success": true,
+      "details": "Task correctly associated with user 04fd6edf-e12f-47b2-bb2d-cb97e3352453",
+      "timestamp": "2025-09-23T17:54:46.267070"
+    },
+    {
+      "test_name": "Get Task by ID: f4ba94d9-48ff-463a-bacf-dfafeedb5abb",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.323891"
+    },
+    {
+      "test_name": "Update Task: f4ba94d9-48ff-463a-bacf-dfafeedb5abb",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.376180"
+    },
+    {
+      "test_name": "Toggle Task Completion: f4ba94d9-48ff-463a-bacf-dfafeedb5abb",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.429480"
+    },
+    {
+      "test_name": "Delete Task: f4ba94d9-48ff-463a-bacf-dfafeedb5abb",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.483158"
+    },
+    {
+      "test_name": "Register User: testuser2_175446@example.com",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.769211"
+    },
+    {
+      "test_name": "Get Tasks as Second User",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.822812"
+    },
+    {
+      "test_name": "User Task Isolation",
+      "success": true,
+      "details": "User 2 sees 0 tasks (should be 0)",
+      "timestamp": "2025-09-23T17:54:46.822864"
+    },
+    {
+      "test_name": "Create Task: High Priority Work Task",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.878755"
+    },
+    {
+      "test_name": "Task User Association",
+      "success": true,
+      "details": "Task correctly associated with user 04fd6edf-e12f-47b2-bb2d-cb97e3352453",
+      "timestamp": "2025-09-23T17:54:46.878819"
+    },
+    {
+      "test_name": "Create Task: Personal Shopping",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.931642"
+    },
+    {
+      "test_name": "Task User Association",
+      "success": true,
+      "details": "Task correctly associated with user 04fd6edf-e12f-47b2-bb2d-cb97e3352453",
+      "timestamp": "2025-09-23T17:54:46.931695"
+    },
+    {
+      "test_name": "Get All User Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:46.991316"
+    },
+    {
+      "test_name": "User Task Count",
+      "success": true,
+      "details": "User has 4 tasks",
+      "timestamp": "2025-09-23T17:54:46.991367"
+    },
+    {
+      "test_name": "Cleanup Task: 38d7c74c-92aa-49fe-ac91-716b365625ea",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:47.044948"
+    },
+    {
+      "test_name": "Cleanup Task: ddb50aa0-ecbd-40de-96a0-1b597cca68ba",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:47.097743"
+    },
+    {
+      "test_name": "Cleanup Task: 5bacff9e-0cc7-4e8c-8510-7fc5be1873fc",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:47.153054"
+    },
+    {
+      "test_name": "Cleanup Task: fbe97d33-4c71-4104-9175-89e0340faf6b",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:54:47.205123"
+    }
+  ],
+  "created_users": 2,
+  "authentication_features_tested": [
+    "user_registration",
+    "user_login",
+    "jwt_token_authentication",
+    "user_isolation",
+    "unauthorized_access_prevention",
+    "invalid_credentials_handling"
+  ],
+  "task_features_tested": [
+    "task_types_one_time_and_regular",
+    "view_modes_daily_weekly_monthly",
+    "authenticated_crud_operations",
+    "user_specific_task_filtering",
+    "task_completion_toggle",
+    "priority_and_category_support"
+  ]
+}

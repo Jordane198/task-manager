@@ -1,0 +1,137 @@
+{
+  "summary": {
+    "total_tests": 21,
+    "passed_tests": 20,
+    "failed_tests": 1,
+    "success_rate": 95.23809523809523,
+    "timestamp": "2025-09-23T17:31:15.343428"
+  },
+  "detailed_results": [
+    {
+      "test_name": "API Health Check",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.333757"
+    },
+    {
+      "test_name": "Create Task: Test Task 1",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.384244"
+    },
+    {
+      "test_name": "Create Task: Test Task 2",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.441062"
+    },
+    {
+      "test_name": "Create Task: Test Task 3",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.493188"
+    },
+    {
+      "test_name": "Get All Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.545466"
+    },
+    {
+      "test_name": "Task List Structure",
+      "success": true,
+      "details": "Returned 7 tasks",
+      "timestamp": "2025-09-23T17:31:14.546586"
+    },
+    {
+      "test_name": "Get Task by ID: 1e5936de-b407-48ac-b76e-c9ba8c1aa7af",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.599263"
+    },
+    {
+      "test_name": "Get Task by ID: 6b7746fd-91d1-4b71-9df0-32b78c2d5f47",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.651172"
+    },
+    {
+      "test_name": "Update Task: 1e5936de-b407-48ac-b76e-c9ba8c1aa7af",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.706359"
+    },
+    {
+      "test_name": "Toggle Task Completion: 6b7746fd-91d1-4b71-9df0-32b78c2d5f47",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.760970"
+    },
+    {
+      "test_name": "Filter Active Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.815612"
+    },
+    {
+      "test_name": "Filter Completed Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.869745"
+    },
+    {
+      "test_name": "Filter High Priority Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.922681"
+    },
+    {
+      "test_name": "Filter Work Category Tasks",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:14.972030"
+    },
+    {
+      "test_name": "Get Non-existent Task",
+      "success": true,
+      "details": "Status: 404, Expected: 404",
+      "timestamp": "2025-09-23T17:31:15.025166"
+    },
+    {
+      "test_name": "Update Non-existent Task",
+      "success": true,
+      "details": "Status: 404, Expected: 404",
+      "timestamp": "2025-09-23T17:31:15.076301"
+    },
+    {
+      "test_name": "Delete Non-existent Task",
+      "success": true,
+      "details": "Status: 404, Expected: 404",
+      "timestamp": "2025-09-23T17:31:15.127054"
+    },
+    {
+      "test_name": "Create Task with Empty Title",
+      "success": false,
+      "details": "Status: 200, Expected: 422, Response: {'id': '299accff-1984-49b3-be34-712a0bd2040e', 'title': '', 'description': 'Test', 'completed': False, 'priority': 'medium', 'category': 'personal', 'created_at': '2025-09-23T17:31:15.173056Z', 'updated_at': '2025-09-23T17:31:15.173062Z'}",
+      "timestamp": "2025-09-23T17:31:15.176346"
+    },
+    {
+      "test_name": "Delete Task: 1e5936de-b407-48ac-b76e-c9ba8c1aa7af",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:15.233089"
+    },
+    {
+      "test_name": "Delete Task: 6b7746fd-91d1-4b71-9df0-32b78c2d5f47",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:15.286665"
+    },
+    {
+      "test_name": "Delete Task: a24e0985-25b5-4aec-8d9f-28a412e728da",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-09-23T17:31:15.342011"
+    }
+  ]
+}
